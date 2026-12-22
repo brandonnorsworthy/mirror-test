@@ -1,0 +1,12 @@
+name: check
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "mirrored ${{ github.ref }}"
